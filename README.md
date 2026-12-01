@@ -45,8 +45,7 @@ To begin my career as a Data Analyst, apply my analytical skills, solve business
 ## 🤝 Connect With Me
 
 - **GitHub:** https://github.com/injeti-praveen
-- **LinkedIn:** Add your LinkedIn profile URL here.
-
+- **LinkedIn:** https://www.linkedin.com/in/injeti-praveen-3731bb2b2/
 ---
 
 ⭐ Thank you for visiting my GitHub portfolio!
