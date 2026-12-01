@@ -37,6 +37,9 @@ More project details and files will be added to this portfolio.
 - Python
 - Power BI
 - Tableau
+- SQL
+- EXCEL
+- CYBER SECURITY
 
 ## 🎯 Career Objective
 
